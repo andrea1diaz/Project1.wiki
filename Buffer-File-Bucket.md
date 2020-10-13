@@ -42,10 +42,10 @@ Opens the filename in binary mode and writes the header ([`write_header`](#int-w
 Closes the file and cleans the `buffer`.
 
 #### `int read (int addr = -1)`
-If the `addr` is -1 it calls [`file::length_field_buffer::read`](https://github.com/andrea1diaz/Project1/wiki/Bucket-Buffer#int-read-stdfstream-stream) otherwise calls [`db::bucket_buffer::dread`](https://github.com/andrea1diaz/Project1/wiki/Bucket-Buffer#int-dread-stdfstream-stream-int-addr) 
+If the `addr` is -1 it calls [`db::bucket_buffer::read`](https://github.com/andrea1diaz/Project1/wiki/Bucket-Buffer#int-read-stdfstream-stream) otherwise calls [`db::bucket_buffer::dread`](https://github.com/andrea1diaz/Project1/wiki/Bucket-Buffer#int-dread-stdfstream-stream-int-addr) 
 
 #### `int write (int addr = -1)`
-If the `addr` is -1 it calls [`file::length_field_buffer::write`](https://github.com/andrea1diaz/Project1/wiki/Bucket-Buffer#int-write-stdfstream-stream) otherwise calls [`db::bucket_buffer::dwrite`](https://github.com/andrea1diaz/Project1/wiki/Bucket-Buffer#int-dwrite-stdfstream-stream-int-addr 
+If the `addr` is -1 it calls [`db::bucket_buffer::write`](https://github.com/andrea1diaz/Project1/wiki/Bucket-Buffer#int-write-stdfstream-stream) otherwise calls [`db::bucket_buffer::dwrite`](https://github.com/andrea1diaz/Project1/wiki/Bucket-Buffer#int-dwrite-stdfstream-stream-int-addr)
 
 #### `int rewind ()`
 Changes the position in the file to the beginning.
