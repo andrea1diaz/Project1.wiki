@@ -1,5 +1,7 @@
 The Buffer File orders the operations that the [`length_field_buffer`]() will handle directly to the file.
 
+## buffer_file [:link:](https://github.com/andrea1diaz/Project1/blob/master/src/bufferfile.h)
+
 ### Protected variables
 ```
 int header_size; // size of the header
@@ -7,22 +9,22 @@ std::fstream file; // file to pass to the length_field_buffer
 ```
 
 ### Public methods
-* [`buffer_file (file::length_field_buffer &)`]()
-* [`int open (char *filename)`]()
-* [`int create (char *filename)`]()
-* [`int close()`]()
-* [`int read (int addr = -1)`]()
-* [`int write (int addr = -1)`]()
-* [`int rewind ()`]()
-* [`int append()`]()
-* [`file::length_field_buffer &get_buffer ()`]()
+* [`buffer_file (file::length_field_buffer &)`](#buffer_file-filelength_field_buffer-)
+* [`int open (char *filename)`](#int-open-char-filename)
+* [`int create (char *filename)`](#int-create-char-filename)
+* [`int close()`](#int-close)
+* [`int read (int addr = -1)`](#int-read-int-addr---1)
+* [`int write (int addr = -1)`](#int-write-int-addr---1)
+* [`int rewind ()`](#int-rewind-)
+* [`int append()`](#int-append)
+* [`file::length_field_buffer &get_buffer ()`](#filelength_field_buffer-get_buffer-)
 
 ### Protected methods
-* [`int read_header()`]()
-* [`int write_header()`]()
+* [`int read_header()`](#int-read_header)
+* [`int write_header()`](#int-write_header)
 
 ### Protected data structures
-* [`file::length_field_buffer &buffer`]()
+* [`file::length_field_buffer &buffer`](#filelength_field_buffer-buffer)
 
 ***
 
