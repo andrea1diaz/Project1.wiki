@@ -30,13 +30,13 @@ std::fstream file; // file to pass to the length_field_buffer
 
 ### Public methods
 #### `buffer_file (file::length_field_buffer &)`
-Its default constructor only initialise the `buffer_file` with an existing [`file::length_field_buffer`]()
+Its default constructor only initialise the `buffer_file` with an existing [`file::length_field_buffer`](https://github.com/andrea1diaz/Project1/wiki/Length-Field-Buffer)
 
 #### `int open (char *filename)`
-Opens the filename in binary mode and reads the header ([`read_header`]()) changing the position of the cursor in the file just after it.
+Opens the filename in binary mode and reads the header ([`read_header`](#int-read_header)) changing the position of the cursor in the file just after it.
 
 #### `int create (char *filename)`
-Opens the filename in binary mode and writes the header ([`write_header`]()).
+Opens the filename in binary mode and writes the header ([`write_header`](#int-write_header)).
 
 #### `int close()`
 Closes the file and cleans the `buffer`.
