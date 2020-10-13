@@ -12,7 +12,7 @@ std::vector<char *> indexed_files; // auxiliar data for the ncurses visualisatio
 ```
 
 ### Public methods
-* [`Hashing (int size = -1);`](https://github.com/andrea1diaz/Project1/wiki/_new#hashing-int-size---1)
+* [`Hashing (int size = -1);`](#hashing-int)
 * [`~Hashing();`]()
 * [`int open (char *name);`]()
 * [`int create (char *name);`]()
