@@ -29,20 +29,20 @@ std::vector<char *> indexed_files; // auxiliar data for the ncurses visualisatio
 * [`int double_size ();`](#int-double_size-)
 * [`int collapse ();`](#int-collapse-)
 * [`int insert_bucket (int bucket_addr, int first, int last);`](#int-insert_bucket-int-bucket_addr-int-first-int-last)
-* [`int remove_bucket (int bucket_ind, int levels);`]()
-* [`int find (char *key);`]()
+* [`int remove_bucket (int bucket_ind, int levels);`](#int-remove_bucket-int-bucket_ind-int-levels)
+* [`int find (char *key);`](#int-find-char-key
 * [`int store_bucket (db::bucket *bkt);`](#int-store_bucket-dbbucket-bkt)
-* [`int load_bucket (db::bucket *bkt, int bucket_addr);`]()
+* [`int load_bucket (db::bucket *bkt, int bucket_addr);`](#int-store_bucket-dbbucket-bkt)
 * [`int pack () const;`](#int-pack--const)
-* [`int unpack ();`]()
+* [`int unpack ();`](#int-unpack-)
 
 ### Protected data structures
-* [`db::bucket *current_bucket;`]()
-* [`db::bucket *print_bucket;`]()
-* [`db::bucket_buffer *bkt_buffer;`]()
+* [`db::bucket *current_bucket;`](#dbbucket-current_bucket)
+* [`db::bucket *print_bucket;`](#dbbucket-print_bucket)
+* [`db::bucket_buffer *bkt_buffer;`](#dbbucket_buffer-bkt_buffer)
 * [`file::buffer_file *dir_file;`](#filebuffer_file-dir_file)
 * [`file::buffer_file_bucket *bucket_file;`](#filebuffer_file_bucket-bucket_file)
-* [`file::length_field_buffer *dir_buffer;`]()
+* [`file::length_field_buffer *dir_buffer;`](#filelength_field_buffer-dir_buffer)
 
 
 
