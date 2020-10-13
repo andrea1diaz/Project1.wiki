@@ -1,5 +1,0 @@
-This implementation is part of the DataBases course.
-
-# Introduction
-There are two implementations of file indexing and file accessing, B+ Tree and Extendible Hashing. Both use different techniques and structural complexities that will be explain furthermore in the documentation
-
