@@ -87,16 +87,16 @@ Prints the current data inside the Hash buckets.
 
 ### Protected methods
 #### `int double_size ()`
-Used by [`db::bucket`]() to double the size of the buckets that the Hash can contain and adds another level to it. This way the size of the Hash is only increased when necessary. 
+Used by [`db::bucket`](https://github.com/andrea1diaz/Project1/wiki/Bucket) to double the size of the buckets that the Hash can contain and adds another level to it. This way the size of the Hash is only increased when necessary. 
 
 #### `int collapse ()`
-Used by [`db::bucket`]() to halve the size of the buckets that the Hash can contain and adds another level to it.
+Used by [`db::bucket`](https://github.com/andrea1diaz/Project1/wiki/Bucket) to halve the size of the buckets that the Hash can contain and adds another level to it.
 
 #### `int insert_bucket (int bucket_addr, int first, int last)`
-Used by [`db::bucket`]() to insert a new bucket in the `bucket_addr`.
+Used by [`db::bucket`](https://github.com/andrea1diaz/Project1/wiki/Bucket) to insert a new bucket in the `bucket_addr`.
 
 #### `int remove_bucket (int bucket_ind, int levels)`
-Used by [`db::bucket`]() to delete a bucket in the `bucket_addr`.
+Used by [`db::bucket`](https://github.com/andrea1diaz/Project1/wiki/Bucket) to delete a bucket in the `bucket_addr`.
 
 #### `int find (char *key)`
 It returns the address of the bucket where the key is contained by calling the [`make_addr`](#int-make_addr-char-key-int-levels) function.
