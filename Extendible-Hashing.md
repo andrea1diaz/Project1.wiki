@@ -1,6 +1,6 @@
 We created a specific class for this structure that manages the principal file, its buffer, the bucket file and its corresponding buffer. This class creates an abstraction of the work done by the bucket and buffer files, not opening, writing or reading anything directly from them; making the interaction with the Hashing indexing easier for the user.
 
-## Hashing[:link:](https://github.com/andrea1diaz/Project1/blob/master/src/extendible-hashing.h)
+## Hashing [:link:](https://github.com/andrea1diaz/Project1/blob/master/src/extendible-hashing.h)
 ### Protected auxiliar variables
 ```
 int max_keys; // size of max keys the buckets will contain
