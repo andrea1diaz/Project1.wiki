@@ -55,9 +55,11 @@ std::vector<char *> indexed_files; // auxiliar data for the ncurses visualisatio
 ### Public Methods
 
 #### `Hashing (int)`
-Default constructor that recibes one parameter `int`, this parameter has a default value of `-1`. The parameter sets the max keys per bucket in the Hash, it too initialises all the protected variables and protected data structures;
+Default constructor that recibes one parameter `int`, this parameter has a default value of `-1`. The parameter sets the max keys per bucket in the Hash, it too initialises all the protected variables and protected data structures.
 
 #### `~Hashing()`
+Calls the [`close ()`](#int-close-) function.
+
 #### `int open (char *name)`
 #### `int create (char *name)`
 #### `int close ()`
