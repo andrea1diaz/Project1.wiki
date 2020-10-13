@@ -117,7 +117,7 @@ Loads all the information from the [`dir_buffer`]() into the auxiliary variables
 
 ### Protected data structures
 #### `db::bucket *current_bucket`
-Stores one bucket as the Hash only has one bucket loaded at a time.
+Stores a single bucket as the Hash only stores one bucket loaded at a time.
 
 #### `db::bucket *print_bucket`
 Its an auxiliar bucket for the [`print`](#stdostream-print-stdostream-stream) function. It is never used in Hash operations.
