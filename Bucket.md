@@ -1,4 +1,5 @@
 The Bucket structure for the [`current_bucket`](https://github.com/andrea1diaz/Project1/wiki/Extendible-Hashing#dbbucket-current_bucket). It works as bucket manager, handling all operations to it, such as its overflow, combination, delete and insertion.
+This is a friend class of [Hashing](https://github.com/andrea1diaz/Project1/wiki/Extendible-Hashing)
 
 ## Hashing [:link:](https://github.com/andrea1diaz/Project1/blob/master/src/bucket.h)
 ### Protected auxiliar variable
