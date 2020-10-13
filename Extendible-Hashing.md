@@ -30,7 +30,7 @@ std::vector<char *> indexed_files; // auxiliar data for the ncurses visualisatio
 * [`int collapse ();`](#int-collapse-)
 * [`int insert_bucket (int bucket_addr, int first, int last);`](#int-insert_bucket-int-bucket_addr-int-first-int-last)
 * [`int remove_bucket (int bucket_ind, int levels);`](#int-remove_bucket-int-bucket_ind-int-levels)
-* [`int find (char *key);`](#int-find-char-key
+* [`int find (char *key);`](#int-find-char-key)
 * [`int store_bucket (db::bucket *bkt);`](#int-store_bucket-dbbucket-bkt)
 * [`int load_bucket (db::bucket *bkt, int bucket_addr);`](#int-store_bucket-dbbucket-bkt)
 * [`int pack () const;`](#int-pack--const)
