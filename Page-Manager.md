@@ -12,11 +12,11 @@ long page_id_count;
 
 ### Public methods
 * [`pagemanager(std::string file_name, bool trunc = false)`](#pagemanagerstdstring-file_name-bool-trunc--false)
-* [`~pagemanager()`]()
-* [`inline bool is_empty()`]()
-* [`template <class Register> void save(const long &n, Register &reg)`]()
-* [`template <class Register> bool recover(const long &n, Register &reg)`]()
-* [`template <class Register> void erase(const long &n, Register &reg)`]()
+* [`~pagemanager()`](#pagemanager)
+* [`inline bool is_empty()`](#inline-bool-is_empty)
+* [`template <class Register> void save(const long &n, Register &reg)`](#template-class-register-void-saveconst-long-n-register-reg)
+* [`template <class Register> bool recover(const long &n, Register &reg)`](#template-class-register-bool-recoverconst-long-n-register-reg)
+* [`template <class Register> void erase(const long &n, Register &reg)`](#template-class-register-void-eraseconst-long-n-register-reg)
 
 ***
 
